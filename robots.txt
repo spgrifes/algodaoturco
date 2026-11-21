@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://algodaoturco.com.br/sitemap.xml
